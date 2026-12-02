@@ -1,2 +1,2 @@
-# syrcompnay
-syr company
+# syrcompany
+syrcompany
